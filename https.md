@@ -34,7 +34,7 @@ but each one has its own purpose and use cases.
 | Module   | Protocol Version | Encryption | Key Features | Best For |
 |----------|------------------|------------|--------------|----------|
 | **http** | HTTP/1.1         | No       | Basic request–response handling, one request at a time | Testing, internal tools |
-| **https**| HTTP/1.1         | Yes      | Same as `http` but secure | Public-facing apps, secure APIs |
+| **https**| HTTP/1.1         | Yes      | Same as http but secure | Public-facing apps, secure APIs |
 | **http2**| HTTP/2           | Yes (in browsers) | Multiplexing, header compression, server push | High-performance, modern apps |
 
 ---
